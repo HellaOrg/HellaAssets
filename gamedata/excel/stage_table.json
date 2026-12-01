@@ -97905,6 +97905,426 @@
       }
     ,
     
+      "act1football_ex01": {
+        "stageType": "ACTIVITY",
+        "difficulty": "NORMAL",
+        "performanceStageFlag": "NORMAL_STAGE",
+        "diffGroup": "NONE",
+        "unlockCondition": [
+          {
+            "stageId": "act1football_07",
+            "completeState": "PASS"
+          }
+        ],
+        "stageId": "act1football_ex01",
+        "levelId": "Activities/ACT1FOOTBALL/level_act1football_ex01",
+        "zoneId": "act1football_zone2",
+        "code": "PF-EX-1",
+        "name": "Clash of Styles",
+        "description": "A clash of differing tactics and philosophies always leads to plenty of talking points. Ultimately, however, it is what happens on the field that matters.\n<color=#3436fb><Penalty Shootout></color> Game is decided by penalty shootout if the two sides are tied when time runs out.\n<color=#3436fb><Mercy Rule></color> First team to get a 5-goal lead wins.",
+        "hardStagedId": null,
+        "sixStarStageId": null,
+        "dangerLevel": "-",
+        "dangerPoint": -1.0,
+        "loadingPicId": "loading_PF_field",
+        "canPractice": false,
+        "canBattleReplay": false,
+        "apCost": 0,
+        "apFailReturn": 0,
+        "maxSlot": -1,
+        "etItemId": null,
+        "etCost": -1,
+        "etFailReturn": -1,
+        "etButtonStyle": null,
+        "apProtectTimes": 0,
+        "diamondOnceDrop": 0,
+        "practiceTicketCost": -1,
+        "dailyStageDifficulty": 0,
+        "expGain": 0,
+        "goldGain": 0,
+        "loseExpGain": 0,
+        "loseGoldGain": 0,
+        "passFavor": 0,
+        "completeFavor": 0,
+        "slProgress": 0,
+        "displayMainItem": null,
+        "hilightMark": false,
+        "bossMark": false,
+        "isPredefined": false,
+        "isHardPredefined": false,
+        "isSkillSelectablePredefined": false,
+        "isStoryOnly": false,
+        "appearanceStyle": "MAIN_NORMAL",
+        "stageDropInfo": {
+          "firstPassRewards": null,
+          "firstCompleteRewards": null,
+          "passRewards": null,
+          "completeRewards": null,
+          "displayRewards": [
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ],
+          "displayDetailRewards": [
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ]
+        },
+        "canUseCharm": false,
+        "canUseTech": false,
+        "canUseTrapTool": false,
+        "canUseBattlePerformance": false,
+        "canUseFirework": false,
+        "canMultipleBattle": false,
+        "startButtonOverrideId": null,
+        "isStagePatch": false,
+        "mainStageId": "act1football_ex01",
+        "extraCondition": null,
+        "extraInfo": null,
+        "sixStarBaseDesc": null,
+        "sixStarDisplayRewardList": null,
+        "advancedRuneIdList1": [
+
+        ],
+        "advancedRuneIdList2": [
+
+        ],
+        "useSpecialSizeMapPreview": false
+      }
+    ,
+    
+      "act1football_ex02": {
+        "stageType": "ACTIVITY",
+        "difficulty": "NORMAL",
+        "performanceStageFlag": "NORMAL_STAGE",
+        "diffGroup": "NONE",
+        "unlockCondition": [
+          {
+            "stageId": "act1football_ex01",
+            "completeState": "PASS"
+          }
+        ],
+        "stageId": "act1football_ex02",
+        "levelId": "Activities/ACT1FOOTBALL/level_act1football_ex02",
+        "zoneId": "act1football_zone2",
+        "code": "PF-EX-2",
+        "name": "First Strike",
+        "description": "The fans have showed up in a torrential rainstorm, hoping to see their team win big. Don't disappoint them!\n<color=#3436fb><Convection Storm></color> Lightning strikes the football, dealing damage to nearby units and stunning them.\n<color=#3436fb><Penalty Shootout></color> Game is decided by penalty shootout if the two sides are tied when time runs out.\n<color=#3436fb><Mercy Rule></color> First team to get a 5-goal lead wins.",
+        "hardStagedId": null,
+        "sixStarStageId": null,
+        "dangerLevel": "-",
+        "dangerPoint": -1.0,
+        "loadingPicId": "loading_PF_field",
+        "canPractice": false,
+        "canBattleReplay": false,
+        "apCost": 0,
+        "apFailReturn": 0,
+        "maxSlot": -1,
+        "etItemId": null,
+        "etCost": -1,
+        "etFailReturn": -1,
+        "etButtonStyle": null,
+        "apProtectTimes": 0,
+        "diamondOnceDrop": 0,
+        "practiceTicketCost": -1,
+        "dailyStageDifficulty": 0,
+        "expGain": 0,
+        "goldGain": 0,
+        "loseExpGain": 0,
+        "loseGoldGain": 0,
+        "passFavor": 0,
+        "completeFavor": 0,
+        "slProgress": 0,
+        "displayMainItem": null,
+        "hilightMark": false,
+        "bossMark": false,
+        "isPredefined": false,
+        "isHardPredefined": false,
+        "isSkillSelectablePredefined": false,
+        "isStoryOnly": false,
+        "appearanceStyle": "MAIN_NORMAL",
+        "stageDropInfo": {
+          "firstPassRewards": null,
+          "firstCompleteRewards": null,
+          "passRewards": null,
+          "completeRewards": null,
+          "displayRewards": [
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ],
+          "displayDetailRewards": [
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ]
+        },
+        "canUseCharm": false,
+        "canUseTech": false,
+        "canUseTrapTool": false,
+        "canUseBattlePerformance": false,
+        "canUseFirework": false,
+        "canMultipleBattle": false,
+        "startButtonOverrideId": null,
+        "isStagePatch": false,
+        "mainStageId": "act1football_ex01",
+        "extraCondition": null,
+        "extraInfo": null,
+        "sixStarBaseDesc": null,
+        "sixStarDisplayRewardList": null,
+        "advancedRuneIdList1": [
+
+        ],
+        "advancedRuneIdList2": [
+
+        ],
+        "useSpecialSizeMapPreview": false
+      }
+    ,
+    
+      "act1football_ex03": {
+        "stageType": "ACTIVITY",
+        "difficulty": "NORMAL",
+        "performanceStageFlag": "NORMAL_STAGE",
+        "diffGroup": "NONE",
+        "unlockCondition": [
+          {
+            "stageId": "act1football_ex02",
+            "completeState": "PASS"
+          }
+        ],
+        "stageId": "act1football_ex03",
+        "levelId": "Activities/ACT1FOOTBALL/level_act1football_ex03",
+        "zoneId": "act1football_zone2",
+        "code": "PF-EX-3",
+        "name": "Watch Your Feet",
+        "description": "Some teams will do just about anything to win in the knockout stages. Be on your guard.\n<color=#3436fb><Twister Field></color> A moving tornado will appear, causing nearby enemies to levitate.\n<color=#3436fb><Penalty Shootout></color> Game is decided by penalty shootout if the two sides are tied when time runs out.\n<color=#3436fb><Mercy Rule></color> First team to get a 5-goal lead wins.",
+        "hardStagedId": null,
+        "sixStarStageId": null,
+        "dangerLevel": "-",
+        "dangerPoint": -1.0,
+        "loadingPicId": "loading_PF_field",
+        "canPractice": false,
+        "canBattleReplay": false,
+        "apCost": 0,
+        "apFailReturn": 0,
+        "maxSlot": -1,
+        "etItemId": null,
+        "etCost": -1,
+        "etFailReturn": -1,
+        "etButtonStyle": null,
+        "apProtectTimes": 0,
+        "diamondOnceDrop": 0,
+        "practiceTicketCost": -1,
+        "dailyStageDifficulty": 0,
+        "expGain": 0,
+        "goldGain": 0,
+        "loseExpGain": 0,
+        "loseGoldGain": 0,
+        "passFavor": 0,
+        "completeFavor": 0,
+        "slProgress": 0,
+        "displayMainItem": null,
+        "hilightMark": false,
+        "bossMark": false,
+        "isPredefined": false,
+        "isHardPredefined": false,
+        "isSkillSelectablePredefined": false,
+        "isStoryOnly": false,
+        "appearanceStyle": "MAIN_NORMAL",
+        "stageDropInfo": {
+          "firstPassRewards": null,
+          "firstCompleteRewards": null,
+          "passRewards": null,
+          "completeRewards": null,
+          "displayRewards": [
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ],
+          "displayDetailRewards": [
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ]
+        },
+        "canUseCharm": false,
+        "canUseTech": false,
+        "canUseTrapTool": false,
+        "canUseBattlePerformance": false,
+        "canUseFirework": false,
+        "canMultipleBattle": false,
+        "startButtonOverrideId": null,
+        "isStagePatch": false,
+        "mainStageId": "act1football_ex01",
+        "extraCondition": null,
+        "extraInfo": null,
+        "sixStarBaseDesc": null,
+        "sixStarDisplayRewardList": null,
+        "advancedRuneIdList1": [
+
+        ],
+        "advancedRuneIdList2": [
+
+        ],
+        "useSpecialSizeMapPreview": false
+      }
+    ,
+    
+      "act1football_ex04": {
+        "stageType": "ACTIVITY",
+        "difficulty": "NORMAL",
+        "performanceStageFlag": "NORMAL_STAGE",
+        "diffGroup": "NONE",
+        "unlockCondition": [
+          {
+            "stageId": "act1football_ex03",
+            "completeState": "PASS"
+          }
+        ],
+        "stageId": "act1football_ex04",
+        "levelId": "Activities/ACT1FOOTBALL/level_act1football_ex04",
+        "zoneId": "act1football_zone2",
+        "code": "PF-EX-4",
+        "name": "Champion's Road",
+        "description": "Everyone can see the champion's trophy set up on the sidelines. Who will be crowned the winner when the dust settles?\n<color=#3436fb><Penalty Shootout></color> Game is decided by penalty shootout if the two sides are tied when time runs out.\n<color=#3436fb><Mercy Rule></color> First team to get a 5-goal lead wins.",
+        "hardStagedId": null,
+        "sixStarStageId": null,
+        "dangerLevel": "-",
+        "dangerPoint": -1.0,
+        "loadingPicId": "loading_PF_field",
+        "canPractice": false,
+        "canBattleReplay": false,
+        "apCost": 0,
+        "apFailReturn": 0,
+        "maxSlot": -1,
+        "etItemId": null,
+        "etCost": -1,
+        "etFailReturn": -1,
+        "etButtonStyle": null,
+        "apProtectTimes": 0,
+        "diamondOnceDrop": 0,
+        "practiceTicketCost": -1,
+        "dailyStageDifficulty": 0,
+        "expGain": 0,
+        "goldGain": 0,
+        "loseExpGain": 0,
+        "loseGoldGain": 0,
+        "passFavor": 0,
+        "completeFavor": 0,
+        "slProgress": 0,
+        "displayMainItem": null,
+        "hilightMark": false,
+        "bossMark": false,
+        "isPredefined": false,
+        "isHardPredefined": false,
+        "isSkillSelectablePredefined": false,
+        "isStoryOnly": false,
+        "appearanceStyle": "MAIN_NORMAL",
+        "stageDropInfo": {
+          "firstPassRewards": null,
+          "firstCompleteRewards": null,
+          "passRewards": null,
+          "completeRewards": null,
+          "displayRewards": [
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ],
+          "displayDetailRewards": [
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ]
+        },
+        "canUseCharm": false,
+        "canUseTech": false,
+        "canUseTrapTool": false,
+        "canUseBattlePerformance": false,
+        "canUseFirework": false,
+        "canMultipleBattle": false,
+        "startButtonOverrideId": null,
+        "isStagePatch": false,
+        "mainStageId": "act1football_ex01",
+        "extraCondition": null,
+        "extraInfo": null,
+        "sixStarBaseDesc": null,
+        "sixStarDisplayRewardList": null,
+        "advancedRuneIdList1": [
+
+        ],
+        "advancedRuneIdList2": [
+
+        ],
+        "useSpecialSizeMapPreview": false
+      }
+    ,
+    
       "act1football_s01": {
         "stageType": "ACTIVITY",
         "difficulty": "NORMAL",
@@ -97922,6 +98342,111 @@
         "code": "PF-S-1",
         "name": "Stamina Training",
         "description": "Positional Football is a test of endurance, and good stamina can bring a significant tactical advantage.\n<color=#3436fb><Random Team></color> Randomly encounter a Field, Tactical, or Straight Line team.\n<color=#3436fb><Random Field></color> A Winter Field, Smart Stadium, Convection Storm, Twister Field, or standard field will appear at random.",
+        "hardStagedId": null,
+        "sixStarStageId": null,
+        "dangerLevel": "-",
+        "dangerPoint": -1.0,
+        "loadingPicId": "loading_PF_field",
+        "canPractice": false,
+        "canBattleReplay": false,
+        "apCost": 0,
+        "apFailReturn": 0,
+        "maxSlot": -1,
+        "etItemId": null,
+        "etCost": -1,
+        "etFailReturn": -1,
+        "etButtonStyle": null,
+        "apProtectTimes": 0,
+        "diamondOnceDrop": 0,
+        "practiceTicketCost": -1,
+        "dailyStageDifficulty": 0,
+        "expGain": 0,
+        "goldGain": 0,
+        "loseExpGain": 0,
+        "loseGoldGain": 0,
+        "passFavor": 0,
+        "completeFavor": 0,
+        "slProgress": 0,
+        "displayMainItem": null,
+        "hilightMark": false,
+        "bossMark": false,
+        "isPredefined": false,
+        "isHardPredefined": false,
+        "isSkillSelectablePredefined": false,
+        "isStoryOnly": false,
+        "appearanceStyle": "MAIN_NORMAL",
+        "stageDropInfo": {
+          "firstPassRewards": null,
+          "firstCompleteRewards": null,
+          "passRewards": null,
+          "completeRewards": null,
+          "displayRewards": [
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ],
+          "displayDetailRewards": [
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "COMPLETE"
+            },
+            {
+              "occPercent": "ALWAYS",
+              "type": "ACTIVITY_ITEM",
+              "id": "act1football_milestone_point",
+              "dropType": "NORMAL"
+            }
+          ]
+        },
+        "canUseCharm": false,
+        "canUseTech": false,
+        "canUseTrapTool": false,
+        "canUseBattlePerformance": false,
+        "canUseFirework": false,
+        "canMultipleBattle": false,
+        "startButtonOverrideId": null,
+        "isStagePatch": false,
+        "mainStageId": "act1football_s01",
+        "extraCondition": null,
+        "extraInfo": null,
+        "sixStarBaseDesc": null,
+        "sixStarDisplayRewardList": null,
+        "advancedRuneIdList1": [
+
+        ],
+        "advancedRuneIdList2": [
+
+        ],
+        "useSpecialSizeMapPreview": false
+      }
+    ,
+    
+      "act1football_s02": {
+        "stageType": "ACTIVITY",
+        "difficulty": "NORMAL",
+        "performanceStageFlag": "NORMAL_STAGE",
+        "diffGroup": "NONE",
+        "unlockCondition": [
+          {
+            "stageId": "act1football_tr01",
+            "completeState": "PASS"
+          }
+        ],
+        "stageId": "act1football_s02",
+        "levelId": "Activities/ACT1FOOTBALL/level_act1football_sub-1-2",
+        "zoneId": "act1football_zone3",
+        "code": "PF-S-2",
+        "name": "Dribbling Practice",
+        "description": "The tactics of Positional Football are myriad, but dribbling skills are the foundation of all of them.\n<color=#3436fb><Random Team></color> Randomly encounter a Team Goalkeeper-First, Ball Mania Club, Sportmen United, or Magic FC.\n<color=#3436fb><Random Field></color> A Winter Field, Smart Stadium, Convection Storm, Twister Field, or standard field will appear at random.",
         "hardStagedId": null,
         "sixStarStageId": null,
         "dangerLevel": "-",
@@ -260616,7 +261141,7 @@
         ],
         "stageId": "act24side_st01",
         "levelId": null,
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-ST-1",
         "name": "Nightmare",
         "description": "Madness guides an old man, pointing him in the direction of fate.",
@@ -260710,7 +261235,7 @@
         ],
         "stageId": "act24side_01",
         "levelId": "Activities/act24side/level_act24side_01",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-1",
         "name": "Forest Menaces",
         "description": "Trifling annoyances in the forest might just be a cover for something deadlier within.",
@@ -260722,7 +261247,7 @@
         "canPractice": true,
         "canBattleReplay": true,
         "apCost": 9,
-        "apFailReturn": 8,
+        "apFailReturn": 9,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -260736,7 +261261,7 @@
         "goldGain": 90,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 8,
+        "passFavor": 9,
         "completeFavor": 9,
         "slProgress": 0,
         "displayMainItem": null,
@@ -260804,7 +261329,7 @@
         ],
         "stageId": "act24side_tr01",
         "levelId": "Activities/act24side/level_act24side_tr01",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-TR-1",
         "name": "Attack! King of the Skies!",
         "description": "The king of the skies scorches the earth with fire full of ire.\n<@lv.mhfs>Friendly Units are stronger on this map.</>",
@@ -260898,7 +261423,7 @@
         ],
         "stageId": "act24side_02",
         "levelId": "Activities/act24side/level_act24side_02",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-2",
         "name": "Hard As A Rock",
         "description": "No matter how hard-headed one may be, there is always a soft spot somewhere.",
@@ -260910,7 +261435,7 @@
         "canPractice": true,
         "canBattleReplay": true,
         "apCost": 9,
-        "apFailReturn": 8,
+        "apFailReturn": 9,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -260924,7 +261449,7 @@
         "goldGain": 90,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 8,
+        "passFavor": 9,
         "completeFavor": 9,
         "slProgress": 0,
         "displayMainItem": null,
@@ -260992,7 +261517,7 @@
         ],
         "stageId": "act24side_03",
         "levelId": "Activities/act24side/level_act24side_03",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-3",
         "name": "Head-on Assault",
         "description": "Snap off the claws of fate, and tear it apart.",
@@ -261004,7 +261529,7 @@
         "canPractice": true,
         "canBattleReplay": true,
         "apCost": 9,
-        "apFailReturn": 8,
+        "apFailReturn": 9,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -261018,7 +261543,7 @@
         "goldGain": 90,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 8,
+        "passFavor": 9,
         "completeFavor": 9,
         "slProgress": 0,
         "displayMainItem": null,
@@ -261086,7 +261611,7 @@
         ],
         "stageId": "act24side_04",
         "levelId": "Activities/act24side/level_act24side_04",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-4",
         "name": "Broken Wings",
         "description": "Be careful of even a feather, gently falling.",
@@ -261098,7 +261623,7 @@
         "canPractice": true,
         "canBattleReplay": true,
         "apCost": 15,
-        "apFailReturn": 14,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -261112,7 +261637,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 14,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -261180,7 +261705,7 @@
         ],
         "stageId": "act24side_st02",
         "levelId": null,
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-ST-2",
         "name": "A Bright Flame in the Dark Forest",
         "description": "Old weapons, new weapons.",
@@ -261274,7 +261799,7 @@
         ],
         "stageId": "act24side_05",
         "levelId": "Activities/act24side/level_act24side_05",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-5",
         "name": "Brutal Perpetrator",
         "description": "Within the forest, docility has always been a disguise.",
@@ -261286,7 +261811,7 @@
         "canPractice": true,
         "canBattleReplay": true,
         "apCost": 15,
-        "apFailReturn": 14,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -261300,7 +261825,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 14,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -261368,7 +261893,7 @@
         ],
         "stageId": "act24side_06",
         "levelId": "Activities/act24side/level_act24side_06",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-6",
         "name": "No-Fly Zone",
         "description": "The sky can be conquered not only by wings, but also by wisdom and your own two hands.",
@@ -261380,7 +261905,7 @@
         "canPractice": true,
         "canBattleReplay": true,
         "apCost": 21,
-        "apFailReturn": 20,
+        "apFailReturn": 21,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -261394,7 +261919,7 @@
         "goldGain": 210,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 20,
+        "passFavor": 21,
         "completeFavor": 21,
         "slProgress": 0,
         "displayMainItem": null,
@@ -261462,7 +261987,7 @@
         ],
         "stageId": "act24side_07",
         "levelId": "Activities/act24side/level_act24side_07",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-7",
         "name": "Heart-Piercing Strike",
         "description": "The spike was lodged deep in the heart, and every beat came accompanied by a stinging pain, but pulling it out would only leave blood dripping everywhere.",
@@ -261474,7 +261999,7 @@
         "canPractice": true,
         "canBattleReplay": true,
         "apCost": 21,
-        "apFailReturn": 20,
+        "apFailReturn": 21,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -261488,7 +262013,7 @@
         "goldGain": 210,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 20,
+        "passFavor": 21,
         "completeFavor": 21,
         "slProgress": 0,
         "displayMainItem": null,
@@ -261556,7 +262081,7 @@
         ],
         "stageId": "act24side_08",
         "levelId": "Activities/act24side/level_act24side_08",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-8",
         "name": "Treachery begets Consequences",
         "description": "Despicable wastewater is futile against the flames of struggle, and after burning, only dust remains.",
@@ -261568,7 +262093,7 @@
         "canPractice": true,
         "canBattleReplay": true,
         "apCost": 21,
-        "apFailReturn": 20,
+        "apFailReturn": 21,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -261582,7 +262107,7 @@
         "goldGain": 210,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 20,
+        "passFavor": 21,
         "completeFavor": 21,
         "slProgress": 0,
         "displayMainItem": null,
@@ -261650,7 +262175,7 @@
         ],
         "stageId": "act24side_09",
         "levelId": "Activities/act24side/level_act24side_09",
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-9",
         "name": "Battle! Blazin' Soul of a Warrior!",
         "description": "I will extinguish the flames with my own hands. Let's finish this.\n<@lv.mhfs>No melee/ranged deployment restrictions on this stage</>",
@@ -261662,7 +262187,7 @@
         "canPractice": true,
         "canBattleReplay": false,
         "apCost": 10,
-        "apFailReturn": 9,
+        "apFailReturn": 10,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -261676,7 +262201,7 @@
         "goldGain": 100,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 9,
+        "passFavor": 10,
         "completeFavor": 10,
         "slProgress": 0,
         "displayMainItem": null,
@@ -261744,9 +262269,9 @@
         ],
         "stageId": "act24side_st03",
         "levelId": null,
-        "zoneId": "act24side_zone1",
+        "zoneId": "act24sre_zone1",
         "code": "CF-ST-3",
-        "name": "Daybreak",
+        "name": "Dawn",
         "description": "A new story begins from here.",
         "hardStagedId": null,
         "sixStarStageId": null,
@@ -261838,7 +262363,7 @@
         ],
         "stageId": "act24side_ex01",
         "levelId": "Activities/act24side/level_act24side_ex01",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-1",
         "name": "Mountain Tremors",
         "description": "<@lv.mhtx>The situation is critical: the beast activity may be putting the village in danger.</>",
@@ -261848,9 +262373,9 @@
         "dangerPoint": -1.0,
         "loadingPicId": "loading_CF_Village",
         "canPractice": true,
-        "canBattleReplay": false,
+        "canBattleReplay": true,
         "apCost": 10,
-        "apFailReturn": 9,
+        "apFailReturn": 10,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -261864,7 +262389,7 @@
         "goldGain": 100,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 9,
+        "passFavor": 10,
         "completeFavor": 10,
         "slProgress": 0,
         "displayMainItem": null,
@@ -261901,7 +262426,7 @@
         "canUseTrapTool": true,
         "canUseBattlePerformance": false,
         "canUseFirework": false,
-        "canMultipleBattle": false,
+        "canMultipleBattle": true,
         "startButtonOverrideId": null,
         "isStagePatch": false,
         "mainStageId": "act24side_ex01",
@@ -261936,7 +262461,7 @@
         ],
         "stageId": "act24side_ex01#f#",
         "levelId": "Activities/act24side/level_act24side_ex01",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-1",
         "name": "Mountain Tremors",
         "description": "<@lv.mhtx>The situation is critical: the beast activity may be putting the village in danger.</>\n<@lv.mhfs>Condition:</>\n<@lv.mhtx>More enemies will appear.</>",
@@ -261948,7 +262473,7 @@
         "canPractice": true,
         "canBattleReplay": false,
         "apCost": 10,
-        "apFailReturn": 5,
+        "apFailReturn": 10,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -261962,7 +262487,7 @@
         "goldGain": 100,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 5,
+        "passFavor": 10,
         "completeFavor": 10,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262030,7 +262555,7 @@
         ],
         "stageId": "act24side_ex02",
         "levelId": "Activities/act24side/level_act24side_ex02",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-2",
         "name": "Big Brawl In The Forest",
         "description": "<@lv.mhtx>A large stampede has emerged from the depths of the forest, and needs to be dealt with urgently.</>",
@@ -262040,9 +262565,9 @@
         "dangerPoint": -1.0,
         "loadingPicId": "loading_CF_Village",
         "canPractice": true,
-        "canBattleReplay": false,
+        "canBattleReplay": true,
         "apCost": 10,
-        "apFailReturn": 9,
+        "apFailReturn": 10,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262056,7 +262581,7 @@
         "goldGain": 100,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 9,
+        "passFavor": 10,
         "completeFavor": 10,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262093,7 +262618,7 @@
         "canUseTrapTool": true,
         "canUseBattlePerformance": false,
         "canUseFirework": false,
-        "canMultipleBattle": false,
+        "canMultipleBattle": true,
         "startButtonOverrideId": null,
         "isStagePatch": false,
         "mainStageId": "act24side_ex01",
@@ -262128,7 +262653,7 @@
         ],
         "stageId": "act24side_ex02#f#",
         "levelId": "Activities/act24side/level_act24side_ex02",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-2",
         "name": "Big Brawl In The Forest",
         "description": "<@lv.mhtx>A large stampede has emerged from the depths of the forest, and needs to be dealt with urgently.</>\n<@lv.mhfs>Condition:</>\n<@lv.mhtx>Pyric Originium Slugs have significantly increased HP, more enemies will appear.</>",
@@ -262140,7 +262665,7 @@
         "canPractice": true,
         "canBattleReplay": false,
         "apCost": 10,
-        "apFailReturn": 5,
+        "apFailReturn": 10,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262154,7 +262679,7 @@
         "goldGain": 100,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 5,
+        "passFavor": 10,
         "completeFavor": 10,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262222,7 +262747,7 @@
         ],
         "stageId": "act24side_ex03",
         "levelId": "Activities/act24side/level_act24side_ex03",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-3",
         "name": "A Tough Match-up",
         "description": "<@lv.mhtx>We have observed some abnormal behavior among the Gravorobeasts and Keratex Clawbeasts.</>",
@@ -262232,9 +262757,9 @@
         "dangerPoint": -1.0,
         "loadingPicId": "loading_CF_Village",
         "canPractice": true,
-        "canBattleReplay": false,
+        "canBattleReplay": true,
         "apCost": 15,
-        "apFailReturn": 14,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262248,7 +262773,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 14,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262285,7 +262810,7 @@
         "canUseTrapTool": true,
         "canUseBattlePerformance": false,
         "canUseFirework": false,
-        "canMultipleBattle": false,
+        "canMultipleBattle": true,
         "startButtonOverrideId": null,
         "isStagePatch": false,
         "mainStageId": "act24side_ex01",
@@ -262320,7 +262845,7 @@
         ],
         "stageId": "act24side_ex03#f#",
         "levelId": "Activities/act24side/level_act24side_ex03",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-3",
         "name": "A Tough Match-up",
         "description": "<@lv.mhtx>We have observed some abnormal behavior among the Gravorobeasts and Keratex Clawbeasts.</>\n<@lv.mhfs>Condition:</>\n<@lv.mhtx>Gravorobeasts and Keratex Clawbeasts take reduced damage from attacks not inflicted on their weak spots</>",
@@ -262332,7 +262857,7 @@
         "canPractice": true,
         "canBattleReplay": false,
         "apCost": 15,
-        "apFailReturn": 7,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262346,7 +262871,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 7,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262414,7 +262939,7 @@
         ],
         "stageId": "act24side_ex04",
         "levelId": "Activities/act24side/level_act24side_ex04",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-4",
         "name": "Fall Hazard",
         "description": "<@lv.mhtx>A large flock of Daimoserrant Fowlbeasts has appeared, but perhaps the Flash Grenade might be of use here.</>\n<@lv.mhitem><Heat Pump Passage></> <@lv.mhtx>Periodically deals great damage to any units on it.</>",
@@ -262424,9 +262949,9 @@
         "dangerPoint": -1.0,
         "loadingPicId": "loading_CF_Village",
         "canPractice": true,
-        "canBattleReplay": false,
+        "canBattleReplay": true,
         "apCost": 15,
-        "apFailReturn": 14,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262440,7 +262965,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 14,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262477,7 +263002,7 @@
         "canUseTrapTool": true,
         "canUseBattlePerformance": false,
         "canUseFirework": false,
-        "canMultipleBattle": false,
+        "canMultipleBattle": true,
         "startButtonOverrideId": null,
         "isStagePatch": false,
         "mainStageId": "act24side_ex01",
@@ -262512,7 +263037,7 @@
         ],
         "stageId": "act24side_ex04#f#",
         "levelId": "Activities/act24side/level_act24side_ex04",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-4",
         "name": "Fall Hazard",
         "description": "<@lv.mhtx>A large flock of Daimoserrant Fowlbeasts has appeared, but perhaps the Flash Grenade might be of use here.</>\n<@lv.mhfs>Condition:</>\n<@lv.mhtx>Enemies have lowered ASPD, but HP and ATK is significantly increased</>\n<@lv.mhitem><Heat Pump Passage></> <@lv.mhtx>Periodically deals great damage to any units on it.</>",
@@ -262524,7 +263049,7 @@
         "canPractice": true,
         "canBattleReplay": false,
         "apCost": 15,
-        "apFailReturn": 7,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262538,7 +263063,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 7,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262606,7 +263131,7 @@
         ],
         "stageId": "act24side_ex05",
         "levelId": "Activities/act24side/level_act24side_ex05",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-5",
         "name": "You Shall Not Pass",
         "description": "<@lv.mhtx>The Raging Direswines are on a menacing rampage and must be swiftly dealt with.</>\n<@lv.mhfs>No melee/ranged deployment restrictions</>",
@@ -262616,9 +263141,9 @@
         "dangerPoint": -1.0,
         "loadingPicId": "loading_CF_Village",
         "canPractice": true,
-        "canBattleReplay": false,
+        "canBattleReplay": true,
         "apCost": 15,
-        "apFailReturn": 14,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262632,7 +263157,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 14,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262669,7 +263194,7 @@
         "canUseTrapTool": true,
         "canUseBattlePerformance": false,
         "canUseFirework": false,
-        "canMultipleBattle": false,
+        "canMultipleBattle": true,
         "startButtonOverrideId": null,
         "isStagePatch": false,
         "mainStageId": "act24side_ex01",
@@ -262704,7 +263229,7 @@
         ],
         "stageId": "act24side_ex05#f#",
         "levelId": "Activities/act24side/level_act24side_ex05",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-5",
         "name": "You Shall Not Pass",
         "description": "<@lv.mhtx>The Raging Direswines are on a menacing rampage and must be swiftly dealt with.</>\n<@lv.mhfs>Condition:</>\n<@lv.mhtx>All allied units have -1 Block, more enemies will appear.</>",
@@ -262716,7 +263241,7 @@
         "canPractice": true,
         "canBattleReplay": false,
         "apCost": 15,
-        "apFailReturn": 7,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262730,7 +263255,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 7,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262798,7 +263323,7 @@
         ],
         "stageId": "act24side_ex06",
         "levelId": "Activities/act24side/level_act24side_ex06",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-6",
         "name": "Dangerous Climb",
         "description": "<@lv.mhtx>Only those close to the peak will be able to pass this test.</>",
@@ -262808,9 +263333,9 @@
         "dangerPoint": -1.0,
         "loadingPicId": "loading_CF_Village",
         "canPractice": true,
-        "canBattleReplay": false,
+        "canBattleReplay": true,
         "apCost": 15,
-        "apFailReturn": 14,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262824,7 +263349,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 14,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262861,7 +263386,7 @@
         "canUseTrapTool": true,
         "canUseBattlePerformance": false,
         "canUseFirework": false,
-        "canMultipleBattle": false,
+        "canMultipleBattle": true,
         "startButtonOverrideId": null,
         "isStagePatch": false,
         "mainStageId": "act24side_ex01",
@@ -262896,7 +263421,7 @@
         ],
         "stageId": "act24side_ex06#f#",
         "levelId": "Activities/act24side/level_act24side_ex06",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-6",
         "name": "Dangerous Climb",
         "description": "<@lv.mhtx>Only those close to the peak will be able to pass this test.</>\n<@lv.mhfs>Condition:</>\n<@lv.mhtx>Daimoserrant Fowlbeasts have increased HP and ATK, 15 tiles are no longer deployable</>",
@@ -262908,7 +263433,7 @@
         "canPractice": true,
         "canBattleReplay": false,
         "apCost": 15,
-        "apFailReturn": 7,
+        "apFailReturn": 15,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -262922,7 +263447,7 @@
         "goldGain": 150,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 7,
+        "passFavor": 15,
         "completeFavor": 15,
         "slProgress": 0,
         "displayMainItem": null,
@@ -262990,7 +263515,7 @@
         ],
         "stageId": "act24side_ex07",
         "levelId": "Activities/act24side/level_act24side_ex07",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-7",
         "name": "Birth of a Hero",
         "description": "<@lv.mhtx>Only heroes who reach the apex will be able to pass this test.</>",
@@ -263000,9 +263525,9 @@
         "dangerPoint": -1.0,
         "loadingPicId": "loading_CF_Village",
         "canPractice": true,
-        "canBattleReplay": false,
+        "canBattleReplay": true,
         "apCost": 20,
-        "apFailReturn": 19,
+        "apFailReturn": 20,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -263016,7 +263541,7 @@
         "goldGain": 200,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 19,
+        "passFavor": 20,
         "completeFavor": 20,
         "slProgress": 0,
         "displayMainItem": null,
@@ -263053,7 +263578,7 @@
         "canUseTrapTool": true,
         "canUseBattlePerformance": false,
         "canUseFirework": false,
-        "canMultipleBattle": false,
+        "canMultipleBattle": true,
         "startButtonOverrideId": null,
         "isStagePatch": false,
         "mainStageId": "act24side_ex01",
@@ -263088,7 +263613,7 @@
         ],
         "stageId": "act24side_ex07#f#",
         "levelId": "Activities/act24side/level_act24side_ex07",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-7",
         "name": "Birth of a Hero",
         "description": "<@lv.mhtx>Only heroes who reach the apex will be able to pass this test.</>\n<@lv.mhfs>Condition:</><@lv.mhtx>8 tiles are no longer deployable, and more enemies will appear.</>\n",
@@ -263100,7 +263625,7 @@
         "canPractice": true,
         "canBattleReplay": false,
         "apCost": 20,
-        "apFailReturn": 10,
+        "apFailReturn": 20,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -263114,7 +263639,7 @@
         "goldGain": 200,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 10,
+        "passFavor": 20,
         "completeFavor": 20,
         "slProgress": 0,
         "displayMainItem": null,
@@ -263182,7 +263707,7 @@
         ],
         "stageId": "act24side_ex08",
         "levelId": "Activities/act24side/level_act24side_ex08",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-8",
         "name": "Torched Alight",
         "description": "<@lv.mhtx>One day, the flames of the earth will in turn terrify the sky.</>\n<@lv.mhitem>No melee/ranged deployment restrictions</>",
@@ -263192,9 +263717,9 @@
         "dangerPoint": -1.0,
         "loadingPicId": "loading_CF_Village",
         "canPractice": true,
-        "canBattleReplay": false,
+        "canBattleReplay": true,
         "apCost": 20,
-        "apFailReturn": 19,
+        "apFailReturn": 20,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -263208,7 +263733,7 @@
         "goldGain": 200,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 19,
+        "passFavor": 20,
         "completeFavor": 20,
         "slProgress": 0,
         "displayMainItem": null,
@@ -263245,7 +263770,7 @@
         "canUseTrapTool": true,
         "canUseBattlePerformance": false,
         "canUseFirework": false,
-        "canMultipleBattle": false,
+        "canMultipleBattle": true,
         "startButtonOverrideId": null,
         "isStagePatch": false,
         "mainStageId": "act24side_ex01",
@@ -263280,7 +263805,7 @@
         ],
         "stageId": "act24side_ex08#f#",
         "levelId": "Activities/act24side/level_act24side_ex08",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-EX-8",
         "name": "Torched Alight",
         "description": "<@lv.mhtx>One day, the flames of the earth will in turn terrify the sky.</>\n<@lv.mhfs>Condition:</><@lv.mhtx>Rathalos has increased HP and ATK, Hunting Tools have significantly increased Redeployment Time</>",
@@ -263292,7 +263817,7 @@
         "canPractice": true,
         "canBattleReplay": false,
         "apCost": 20,
-        "apFailReturn": 10,
+        "apFailReturn": 20,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -263306,7 +263831,7 @@
         "goldGain": 200,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 10,
+        "passFavor": 20,
         "completeFavor": 20,
         "slProgress": 0,
         "displayMainItem": null,
@@ -263374,7 +263899,7 @@
         ],
         "stageId": "act24side_s01",
         "levelId": "Activities/act24side/level_act24side_sub-01",
-        "zoneId": "act24side_zone2",
+        "zoneId": "act24sre_zone2",
         "code": "CF-S-1",
         "name": "Ultimate Skills Showdown",
         "description": "<@lv.mhtx>We've prepawed this trial for 'Hunters' who want to challenge their own limits! Come on, show us your true strength!</>\n<@lv.mhitem>No melee/ranged deployment restrictions</>",
@@ -263384,9 +263909,9 @@
         "dangerPoint": -1.0,
         "loadingPicId": "loading_CF_Village",
         "canPractice": true,
-        "canBattleReplay": false,
+        "canBattleReplay": true,
         "apCost": 10,
-        "apFailReturn": 9,
+        "apFailReturn": 10,
         "maxSlot": -1,
         "etItemId": null,
         "etCost": -1,
@@ -263400,7 +263925,7 @@
         "goldGain": 100,
         "loseExpGain": 0,
         "loseGoldGain": 0,
-        "passFavor": 9,
+        "passFavor": 10,
         "completeFavor": 10,
         "slProgress": 0,
         "displayMainItem": null,
@@ -263437,7 +263962,7 @@
         "canUseTrapTool": true,
         "canUseBattlePerformance": false,
         "canUseFirework": false,
-        "canMultipleBattle": false,
+        "canMultipleBattle": true,
         "startButtonOverrideId": null,
         "isStagePatch": false,
         "mainStageId": "act24side_ex01",
@@ -648075,8 +648600,38 @@
       }
     ,
     
+      "act1football_ex01": {
+        "startTs": 1796050800,
+        "endTs": 1796641199
+      }
+    ,
+    
+      "act1football_ex02": {
+        "startTs": 1796050800,
+        "endTs": 1796641199
+      }
+    ,
+    
+      "act1football_ex03": {
+        "startTs": 1796050800,
+        "endTs": 1796641199
+      }
+    ,
+    
+      "act1football_ex04": {
+        "startTs": 1796050800,
+        "endTs": 1796641199
+      }
+    ,
+    
       "act1football_s01": {
         "startTs": 1795446000,
+        "endTs": 1796641199
+      }
+    ,
+    
+      "act1football_s02": {
+        "startTs": 1796050800,
         "endTs": 1796641199
       }
     ,
@@ -656590,182 +657145,182 @@
     ,
     
       "act24side_st01": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_01": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_tr01": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_02": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_03": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_04": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_st02": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_05": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_06": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_07": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_08": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_09": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_st03": {
-        "startTs": 1694088000,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex01": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex01#f#": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex02": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex02#f#": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex03": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex03#f#": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex04": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex04#f#": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex05": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex05#f#": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex06": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex06#f#": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex07": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex07#f#": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex08": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_ex08#f#": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
       "act24side_s01": {
-        "startTs": 1694732400,
-        "endTs": 1695293999
+        "startTs": 1796050800,
+        "endTs": 1796900399
       }
     ,
     
