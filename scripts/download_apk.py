@@ -18,7 +18,7 @@ def get_apk_url(server, user_agent):
                 page = context.new_page()
 
                 if server == 'cn':
-                    page.goto("https://www.biligame.com/detail/?id=101772", timeout=90000)
+                    page.goto("https://www.biligame.com/detail/?id=101772", wait_until="domcontentloaded", timeout=90000)
                     page.wait_for_selector('a[href^="https://pkg.bili"][href$=".apk"]', timeout=90000)
                     content = page.content()
                     matches = re.findall(r'<a href="https://pkg\.bili[^"]+\.apk', content)
@@ -49,11 +49,12 @@ def download_apk(server, url, dest, user_agent):
     for attempt in range(retries):
         try:
             headers = {'User-Agent': user_agent}
-            response = requests.get(url, headers=headers)
-            response.raise_for_status()
             os.makedirs(dest, exist_ok=True)
-            with open(f'{dest}/{server}.apk', 'wb') as f:
-                f.write(response.content)
+            with requests.get(url, headers=headers, stream=True, timeout=(30, 60)) as response:
+                response.raise_for_status()
+                with open(f'{dest}/{server}.apk', 'wb') as f:
+                    for chunk in response.iter_content(chunk_size=1024 * 1024):
+                        f.write(chunk)
             break
         except requests.exceptions.RequestException as e:
             print(f'Download attempt {attempt + 1} failed: {e}', file=sys.stderr)
