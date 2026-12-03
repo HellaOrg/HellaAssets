@@ -74,6 +74,9 @@ on:
 permissions:
   contents: write
 
+env:
+  PYTHONUNBUFFERED: "1"
+
 jobs:
   update:
     name: Download assets
@@ -161,7 +164,7 @@ jobs:
 
       - name: Download APK
         if: steps.download-assets.outputs.condition == 'true'
-        timeout-minutes: 10
+        timeout-minutes: 45
         working-directory: scripts
         run: |
           source $HOME/venv/bin/activate

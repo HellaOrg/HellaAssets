@@ -4,16 +4,24 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 import json
 import os
+import re
 import requests
 import time
 import zipfile
+
+
+HASH_SUFFIX = re.compile(r'\.[0-9a-f]{6}(?=\.ab$)')
+
+
+def strip_hash(name):
+    return HASH_SUFFIX.sub('', name)
 
 
 def download_file(item, assets_url, download_dir, session):
     filename = item['name']
     print(round(item['totalSize'] / 1e6, 1), 'MB', filename)
 
-    safe_name = filename.replace('/', '_').replace('#', '__').split('.')[0] + '.dat'
+    safe_name = filename.replace('/', '_').replace('#', '__').rsplit('.', 1)[0] + '.dat'
     path = os.path.join(download_dir, safe_name)
 
     for attempt in range(5):
@@ -27,7 +35,9 @@ def download_file(item, assets_url, download_dir, session):
                             f.write(chunk)
 
             with zipfile.ZipFile(path) as z:
-                z.extractall(download_dir)
+                for info in z.infolist():
+                    info.filename = strip_hash(info.filename)
+                    z.extract(info, download_dir)
 
             os.remove(path)
             return
@@ -80,14 +90,15 @@ def main():
 
     os.makedirs(dest, exist_ok=True)
     session = requests.Session()
+    old_hashes = {strip_hash(x['name']): x['hash'] for x in old_list['abInfos']}
     with ThreadPoolExecutor(max_workers=4) as executor:
         for item in new_list['abInfos']:
-            filename = item['name']
+            filename = strip_hash(item['name'])
             hash = item['hash']
 
             is_force_file = any(always in filename or always == filename for always in always_downloads)
             is_skip_file = any(x for x in skip_downloads if x in filename)
-            is_old_file = any(x for x in old_list['abInfos'] if x['name'] == filename and x['hash'] == hash)
+            is_old_file = old_hashes.get(filename) == hash
 
             if is_force_file:
                 pass
