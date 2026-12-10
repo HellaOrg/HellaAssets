@@ -3,7 +3,7 @@
         "commit": "b251597f596621e47036d9543264564220133680"
     },
     "audio_data.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "battle_equip_table.fbs": {
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
@@ -78,7 +78,7 @@
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
     },
     "gacha_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "gamedata_const.fbs": {
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
@@ -90,7 +90,7 @@
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
     },
     "hotupdate_meta_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "init_text.fbs": {
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
@@ -120,7 +120,7 @@
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
     },
     "prts___levels.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "replicate_table.fbs": {
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
@@ -141,13 +141,13 @@
         "commit": "4d96f8de9ca31bc85cb940906bdf01d6d1a23639"
     },
     "shop_client_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "skill_table.fbs": {
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
     },
     "skin_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "special_operator_table.fbs": {
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
