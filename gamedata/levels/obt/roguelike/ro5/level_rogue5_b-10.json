@@ -6295,9 +6295,16 @@
             "m_defined": false,
             "m_value": false
           },
-          "attractImmune": null,
-          "teleportImmune": null,
-          "groundBoundImmune": null
+          "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": null,
+          "isolateImmune": null
         },
         "applyWay": {
           "m_defined": false,
@@ -6490,9 +6497,16 @@
             "m_defined": false,
             "m_value": false
           },
-          "attractImmune": null,
-          "teleportImmune": null,
-          "groundBoundImmune": null
+          "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": null,
+          "isolateImmune": null
         },
         "applyWay": {
           "m_defined": false,
@@ -6708,9 +6722,16 @@
             "m_defined": true,
             "m_value": false
           },
-          "attractImmune": null,
-          "teleportImmune": null,
-          "groundBoundImmune": null
+          "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": null,
+          "isolateImmune": null
         },
         "applyWay": {
           "m_defined": true,
@@ -6918,7 +6939,7 @@
           },
           "blockVolume": {
             "m_defined": true,
-            "m_value": -96075519
+            "m_value": -97386239
           },
           "stunImmune": {
             "m_defined": true,
@@ -6952,9 +6973,16 @@
             "m_defined": true,
             "m_value": true
           },
-          "attractImmune": null,
-          "teleportImmune": null,
-          "groundBoundImmune": null
+          "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": null,
+          "isolateImmune": null
         },
         "applyWay": {
           "m_defined": true,
@@ -7154,7 +7182,7 @@
           },
           "blockVolume": {
             "m_defined": true,
-            "m_value": -178650879
+            "m_value": -181010175
           },
           "stunImmune": {
             "m_defined": true,
@@ -7188,9 +7216,16 @@
             "m_defined": true,
             "m_value": true
           },
-          "attractImmune": null,
-          "teleportImmune": null,
-          "groundBoundImmune": null
+          "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": null,
+          "isolateImmune": null
         },
         "applyWay": {
           "m_defined": true,

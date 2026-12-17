@@ -238,6 +238,54 @@
       "COMMON_SOCIAL_CARD_ALBUM_NAME_CARD_TITLE": "Profile Page"
     ,
     
+      "COMMON_PIXEL_MAP_CLEAR_DESC": "Are you sure you want to clear the Canvas?\n<color=#c32b27>Cannot be undone</color>"
+    ,
+    
+      "COMMON_PIXEL_MAP_CLEAR_SUCCESS_TOAST": "Canvas cleared"
+    ,
+    
+      "COMMON_PIXEL_MAP_EXIT_DESC": "There are unsaved changes. Exit anyway?\nChanges will be auto saved"
+    ,
+    
+      "COMMON_PIXEL_MAP_GUIDER": "Navigator"
+    ,
+    
+      "COMMON_PIXEL_MAP_PALETTE": "Palette"
+    ,
+    
+      "COMMON_PIXEL_MAP_PUBLISH_CONFIRM": "Publish"
+    ,
+    
+      "COMMON_PIXEL_MAP_PUBLISH_DESC": "<color=#c32b27>Cannot be edited after publishing</color>. It can only be set for display after approval.\nConfirm publishing?"
+    ,
+    
+      "COMMON_PIXEL_MAP_PUBLISH_REMAIN_COUNT": "Times Remaining:"
+    ,
+    
+      "COMMON_PIXEL_MAP_PUBLISH_SUCCESS_TOAST": "Published successfully"
+    ,
+    
+      "COMMON_PIXEL_MAP_REJECTED_HINT": "Review failed. Please revise your work."
+    ,
+    
+      "COMMON_PIXEL_MAP_RESET_DESC": "Are you sure you want to reset all unsaved actions?\n<color=#c32b27>This action cannot be undone</color>Cannot be undone"
+    ,
+    
+      "COMMON_PIXEL_MAP_RESET_SUCCESS_TOAST": "Reset Successfully"
+    ,
+    
+      "COMMON_PIXEL_MAP_REVIEW_HINT": "Note: Content that violates public policy or personal privacy is strictly prohibited."
+    ,
+    
+      "COMMON_PIXEL_MAP_SAVE": "Save"
+    ,
+    
+      "COMMON_PIXEL_MAP_SAVE_AND_PUBLISH": "Finish and Publish"
+    ,
+    
+      "COMMON_PIXEL_MAP_SAVE_SUCCESS_TOAST": "Successfully saved"
+    ,
+    
       "COMMON_ART_GALLERY_EXPANDING_IN_DETAIL": "Expanding..."
     ,
     
@@ -547,13 +595,13 @@
       "COMMON_CLUE_OPTIMIZATION_TRANSMIT_TOAST_SUCCESS_2": "Gave <color=#FF6801>{0}</color> clue(s)"
     ,
     
-      "COMMON_INVITE_DIALOG_INVITE": "Invitation"
+      "COMMON_INVITE_DIALOG_INVITE": "Invite"
     ,
     
       "COMMON_INVITE_DIALOG_INVITE_EMPTY": "No friends available to invite"
     ,
     
-      "COMMON_INVITE_DIALOG_INVITE_EMPTY_TIP": "You can also invite a friend with the invite code"
+      "COMMON_INVITE_DIALOG_INVITE_EMPTY_TIP": "Friend list updates may be delayed."
     ,
     
       "COMMON_INVITE_DIALOG_INVITE_SENDED": "Sent"
@@ -568,7 +616,7 @@
       "COMMON_INVITE_DIALOG_RECEIVE_EMPTY": "No invitations"
     ,
     
-      "COMMON_INVITE_DIALOG_RECEIVE_SETTING": "Accept the invitation"
+      "COMMON_INVITE_DIALOG_RECEIVE_SETTING": "Accept new invites"
     ,
     
       "COMMON_INVITE_DIALOG_RECEIVE_TITLE": "Team invitation from a friend"
@@ -593,6 +641,18 @@
     ,
     
       "COMMON_INVITE_ROOM_FULL_TOAST": "Room full, cannot invite any more friends"
+    ,
+    
+      "COMMON_CHAR_SELECT_FILTER_ALL": "ALL"
+    ,
+    
+      "COMMON_CHAR_SELECT_FILTER_PROFESSION": "All jobs"
+    ,
+    
+      "COMMON_CHAR_SELECT_FILTER_RARITY": "Rarity"
+    ,
+    
+      "COMMON_CHAR_SELECT_FILTER_TIME": "Time Obtained"
     ,
     
       "COMMON_SKILL_RANGE_BUTTON_DESC": "Range"
@@ -739,6 +799,9 @@
       "COMMON_DUALFORM_SKIN_SPECIAL": "Special Action"
     ,
     
+      "COMMON_ENEMY_HANDBOOK_IMMUNE_GROUNDBOUND": "Immune to Grounded"
+    ,
+    
       "COMMON_ENEMY_HANDBOOK_IMMUNE_INDUCE": "Immune to Lure"
     ,
     
@@ -760,10 +823,16 @@
       "COMMON_LEVELINFO_MAP": "Map"
     ,
     
+      "COMMON_LEVELINFO_START": "Start"
+    ,
+    
       "COMMON_MAIL_EXPIRE_TOAST": "This mail has expired"
     ,
     
       "COMMON_MAINLINE_FAVOR_UP_TIPS": "<color=#a5a5a5>*The following Operators earn </color><color=#00b0ff>50% more</color> Trust in Main Theme and Supplies stages"
+    ,
+    
+      "COMMON_MINISTORY_FAVOR_UP_TIPS": "<color=#a5a5a5>*The following Operators earn </color><color=#00b0ff>50% more</color> Trust during the event"
     ,
     
       "COMMON_MISSION": "Missions"
@@ -898,7 +967,7 @@
       "SHOP_RANDOMSKIN_DETAIL_DES": "Using the item will give you one of the following unowned outfits at random"
     ,
     
-      "SHOP_RANDOMSKIN_DETAIL_TIP": "Tap to view area preview"
+      "SHOP_RANDOMSKIN_DETAIL_TIP": "Tap to view eligible items"
     ,
     
       "SHOP_RANDOMSKIN_GETALL1": "All items obtained"
@@ -1039,6 +1108,18 @@
       "SO_CHAR_COMMON_BOX_WEEKLYEXP_BUTTON": "Complete weekly Special Missions to gain Special Operator EXP"
     ,
     
+      "SO_CHAR_COMMON_CAN_NOT_SELECT_TOAST": "Operator not yet obtained. Cannot train."
+    ,
+    
+      "SO_CHAR_COMMON_CHAR_FULL_LEVEL_JUDGE_CANCEL": "Cancel"
+    ,
+    
+      "SO_CHAR_COMMON_CHAR_FULL_LEVEL_JUDGE_CONFIRM": "Change Operator"
+    ,
+    
+      "SO_CHAR_COMMON_CHAR_FULL_LEVEL_JUDGE_DESC_CAN_CHANGE_CHAR": "Current operator has reached the max level. You may switch to another Special Operator."
+    ,
+    
       "SO_CHAR_COMMON_DETAIL_UNLOCK_TASK": "Unlock Conditions"
     ,
     
@@ -1099,6 +1180,12 @@
       "SO_CHAR_COMMON_ROGUE_SUPPORT_TEXT": "*Proficiencies of Support Special Operators are limited by your current Proficiencies"
     ,
     
+      "SO_CHAR_COMMON_ROUTE_BTN_TEXT": "Go to Obtain"
+    ,
+    
+      "SO_CHAR_COMMON_SELECT_CHAR_TIP": "Select the Special Operator to train, then tap again to confirm."
+    ,
+    
       "SO_CHAR_COMMON_SKILL_CANCLICK": "Upgrade skill"
     ,
     
@@ -1141,6 +1228,9 @@
       "SO_CHAR_COMMON_WEEKLY_TASK_CONFIRM_TEXT1": "Use all EXP to reach level cap? \n<color=#E41213> (Excess EXP will not be retained)</color>"
     ,
     
+      "SO_CHAR_COMMON_WEEKLY_TASK_CONFIRM_TEXT_CAN_CHANGE_CHAR": "Current level cap reached. Excess EXP will not be retained. Use all EXP anyway?\nYou can switch to another Special Operator"
+    ,
+    
       "SO_CHAR_COMMON_WEEKLY_TASK_EXP": "EXP"
     ,
     
@@ -1153,7 +1243,7 @@
       "SO_CHAR_COMMON_WEEKLY_TASK_LEVELMAX2": "Participate in {0}: {1}\n to raise this Operator"
     ,
     
-      "SO_CHAR_COMMON_WEEKLY_TASK_LOCK": "Participate in {0}: \n{1} to obtain Special Operator and unlock Special Missions"
+      "SO_CHAR_COMMON_WEEKLY_TASK_LOCK": "Participate in {0}:\n{1} to obtain"
     ,
     
       "SO_CHAR_COMMON_WEEKLY_TASK_LV": "LV"
@@ -1966,7 +2056,7 @@
       "SANDBOX_V3_DUNGEON_ZONE_UNLOCK_CONST": "Available to build"
     ,
     
-      "SANDBOX_V3_ENTRY_ARCHIVE": "Archive center"
+      "SANDBOX_V3_ENTRY_ARCHIVE": "Archive Center"
     ,
     
       "SANDBOX_V3_ENTRY_CONTINUE": "Continue"
@@ -3292,6 +3382,12 @@
       "ROGUE_COMMON_UI_INITIAL_UNLOCK_CONDITION": "Unlock Conditions"
     ,
     
+      "ROGUE_COMMON_UI_INIT_GIFT": "Harvest Cultivation Results"
+    ,
+    
+      "ROGUE_COMMON_UI_INIT_REMAIN_CHANCE": "You can select <color=#ffd800>{0}</color> more time(s)"
+    ,
+    
       "ROGUE_COMMON_UI_INVEST_HIGHEST_NUM": "Best Record"
     ,
     
@@ -3337,6 +3433,15 @@
       "ROGUE_COMMON_UI_SACRIFICE_SELECT": "Choose a collectible from the right to exchange"
     ,
     
+      "ROGUE_COMMON_UI_SHOP_BATCH_RECYCLE_CANCLE": "Cancel"
+    ,
+    
+      "ROGUE_COMMON_UI_SHOP_BATCH_RECYCLE_CLEAR": "Reset"
+    ,
+    
+      "ROGUE_COMMON_UI_SHOP_BATCH_RECYCLE_CONFIRM": "Confirm Sale"
+    ,
+    
       "ROGUE_COMMON_UI_SHOP_BEAT_CANNOT": "Touch the goods tentatively"
     ,
     
@@ -3355,6 +3460,9 @@
       "ROGUE_COMMON_UI_SHOP_CLOSED": "Cannot has left"
     ,
     
+      "ROGUE_COMMON_UI_SHOP_GOODS_BANNED_TIP_MISSING_IN_BATTLE": "Taken away by Cannot"
+    ,
+    
       "ROGUE_COMMON_UI_SHOP_INVEST_NUM": "Current Balance"
     ,
     
@@ -3367,10 +3475,10 @@
       "ROGUE_COMMON_UI_SHOP_PRICE": "Price"
     ,
     
-      "ROGUE_COMMON_UI_SHOP_RECYCLE_CONFIRM_1": "Sell at"
+      "ROGUE_COMMON_UI_SHOP_RECYCLE_CONFIRM_1": "Sell for"
     ,
     
-      "ROGUE_COMMON_UI_SHOP_RECYCLE_CONFIRM_2": "?"
+      "ROGUE_COMMON_UI_SHOP_RECYCLE_CONFIRM_2": ":"
     ,
     
       "ROGUE_COMMON_UI_SHOP_RECYCLE_CONFIRM_3": "？"
@@ -3395,6 +3503,9 @@
     ,
     
       "ROGUE_COMMON_UI_SHOP_SOLD_OUT": "Sold Out"
+    ,
+    
+      "ROGUE_COMMON_UI_SHOP_TAB_BATCH_RECYCLE": "Bulk Sell"
     ,
     
       "ROGUE_COMMON_UI_SHOP_TAB_BUY": "Purchase"
@@ -3850,7 +3961,7 @@
       "ACT1FOOTBALL_RESULT_GOAL_DIFFERENCE_TIP": "Squad Goal Difference"
     ,
     
-      "ACT1FOOTBALL_S02_UNLOCK_TIP": "Unlocks after 2026-11-30 08:00:00"
+      "ACT1FOOTBALL_S02_UNLOCK_TIP": "Unlocks after 2026-06-15 16:00:00"
     ,
     
       "ACT1FOOTBALL_SQUAD_SWITCH_BUFF_TEXT": "'{0}' active"
@@ -5749,10 +5860,10 @@
       "ACTIVITY_SWITCH_ONLY_DAY": "Day"
     ,
     
-      "ACTIVITY_SWITCH_ONLY_DAY_1ST": "Available on July 6th, 16:00"
+      "ACTIVITY_SWITCH_ONLY_DAY_1ST": "Available on Dec 17th, 08:00"
     ,
     
-      "ACTIVITY_SWITCH_ONLY_DAY_2ND": "Available on July 7th, 16:00"
+      "ACTIVITY_SWITCH_ONLY_DAY_2ND": "Available on Dec 18th, 08:00"
     ,
     
       "ROGUELIKE_JIEYUAN_VOUCHER_RETENTION": "Conserved"
@@ -25183,7 +25294,7 @@
       "&&1eay69fwgw4hc3ez": "Confirm Purchase"
     ,
     
-      "&&5t7ka2wgc2r4u6ox": "Purchase"
+      "&&5t7ka2wgc2r4u6ox": "to Purchase "
     ,
     
       "&&8r7r6b0uneydc13r": "Refresh"
