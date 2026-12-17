@@ -3971,9 +3971,16 @@
             "m_defined": false,
             "m_value": false
           },
-          "attractImmune": null,
-          "teleportImmune": null,
-          "groundBoundImmune": null
+          "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": null,
+          "isolateImmune": null
         },
         "applyWay": {
           "m_defined": false,
@@ -4160,9 +4167,16 @@
             "m_defined": false,
             "m_value": false
           },
-          "attractImmune": null,
-          "teleportImmune": null,
-          "groundBoundImmune": null
+          "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": null,
+          "isolateImmune": null
         },
         "applyWay": {
           "m_defined": false,
@@ -4367,9 +4381,16 @@
             "m_defined": false,
             "m_value": false
           },
-          "attractImmune": null,
-          "teleportImmune": null,
-          "groundBoundImmune": null
+          "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": null,
+          "isolateImmune": null
         },
         "applyWay": {
           "m_defined": false,

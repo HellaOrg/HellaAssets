@@ -37,6 +37,11 @@
             "nationId": "rim",
             "groupId": null,
             "teamId": null
+          },
+          {
+            "nationId": null,
+            "groupId": "babel",
+            "teamId": null
           }
         ],
         "displayNumber": "R001",
@@ -93,7 +98,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               },
               {
@@ -127,7 +133,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               }
             ],
@@ -169,7 +176,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               },
               {
@@ -203,7 +211,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               }
             ],
@@ -261,7 +270,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               },
               {
@@ -295,7 +305,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               }
             ],
@@ -692,7 +703,8 @@
               "palsyImmune": false,
               "attractImmune": false,
               "teleportImmune": false,
-              "groundBoundImmune": false
+              "groundBoundImmune": false,
+              "isolateImmune": false
             }
           },
           {
@@ -726,7 +738,8 @@
               "palsyImmune": false,
               "attractImmune": false,
               "teleportImmune": false,
-              "groundBoundImmune": false
+              "groundBoundImmune": false,
+              "isolateImmune": false
             }
           }
         ],
@@ -867,6 +880,11 @@
             "nationId": "rim",
             "groupId": null,
             "teamId": null
+          },
+          {
+            "nationId": null,
+            "groupId": "babel",
+            "teamId": null
           }
         ],
         "displayNumber": "R001",
@@ -943,7 +961,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               },
               {
@@ -977,7 +996,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               }
             ],
@@ -1019,7 +1039,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               },
               {
@@ -1053,7 +1074,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               }
             ],
@@ -1111,7 +1133,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               },
               {
@@ -1145,7 +1168,8 @@
                   "palsyImmune": false,
                   "attractImmune": false,
                   "teleportImmune": false,
-                  "groundBoundImmune": false
+                  "groundBoundImmune": false,
+                  "isolateImmune": false
                 }
               }
             ],
@@ -1542,7 +1566,8 @@
               "palsyImmune": false,
               "attractImmune": false,
               "teleportImmune": false,
-              "groundBoundImmune": false
+              "groundBoundImmune": false,
+              "isolateImmune": false
             }
           },
           {
@@ -1576,7 +1601,8 @@
               "palsyImmune": false,
               "attractImmune": false,
               "teleportImmune": false,
-              "groundBoundImmune": false
+              "groundBoundImmune": false,
+              "isolateImmune": false
             }
           }
         ],
