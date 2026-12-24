@@ -197,7 +197,9 @@ jobs:
             if [[ $(cat temp/apk.out) != *"Up to date"* ]]; then
               unzip -q temp/download/${{ inputs.server }}.apk -d temp/apk
               if [[ "${{ inputs.server }}" == "en"  ]] && [[ "${{ inputs.extract_en_assets }}" == "true" ]]; then
-                unzip -q temp/apk/Android/obb/com.YoStarEN.Arknights/main*.obb -d temp/obb
+                unzip -q temp/apk/com.YoStarEN.Arknights.apk -d temp/com
+                unzip -q temp/apk/unityDataAssetPack.apk -d temp/data
+                unzip -q temp/apk/unityStreamingAssetPack.apk -d temp/stream
               fi
               echo $(grep -oP 'https://[^ ]+' temp/apk.out | head -1) > apk_url_${{ inputs.server }}.txt
             fi
