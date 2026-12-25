@@ -21,7 +21,7 @@
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "chapter_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "character_table.fbs": {
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
@@ -48,13 +48,13 @@
         "commit": "dbbc98306982259956f271b71c7fb63a05cdd5d5"
     },
     "clue_data.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "cooperate_battle_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "crisis_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "crisis_v2_table.fbs": {
         "commit": "dbbc98306982259956f271b71c7fb63a05cdd5d5"
@@ -75,7 +75,7 @@
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "favor_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "gacha_table.fbs": {
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
@@ -87,22 +87,22 @@
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "handbook_team_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "hotupdate_meta_table.fbs": {
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "init_text.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "item_table.fbs": {
         "commit": "fdeb291d7dc96894b854355c3d1d79cb38aeb3e5"
     },
     "legion_mode_buff_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "level_script_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "main_text.fbs": {
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
@@ -111,7 +111,7 @@
         "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
     },
     "meta_ui_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "mission_table.fbs": {
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
@@ -132,7 +132,7 @@
         "commit": "dbbc98306982259956f271b71c7fb63a05cdd5d5"
     },
     "roguelike_topic_table.fbs": {
-        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
+        "commit": "b24069f2c7366ad207a83659d4820689704d6c1f"
     },
     "sandbox_perm_table.fbs": {
         "commit": "dbbc98306982259956f271b71c7fb63a05cdd5d5"
@@ -165,7 +165,7 @@
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "tip_table.fbs": {
-        "commit": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739"
+        "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
     },
     "token_table.fbs": {
         "commit": "f05471ac6d2f2d5a9e249dc7b6cf8cde30880bb0"
