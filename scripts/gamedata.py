@@ -199,7 +199,7 @@ def main():
                             print(f"Validated {schema_file} at {commit}")
                         return True
                     except Exception as e:
-                        print(f"Error decoding JSON for {json_file_path}: {e}")
+                        # print(f"Error decoding JSON for {json_file_path}: {e}")
                         return False
 
             def find_prev_commit(commit):
@@ -229,8 +229,7 @@ def main():
             current_commit = _flatbuffers[schema_file]['commit']
             latest_commit = get_commits_page(1)[0]['sha']
 
-            if current_commit == latest_commit:
-                deserialize()
+            if current_commit == latest_commit and deserialize() and validate(latest_commit):
                 continue
 
             while replace_schema(latest_commit) and not (deserialize() and validate(latest_commit)):
